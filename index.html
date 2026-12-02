@@ -77,9 +77,13 @@ img{max-width:100%;display:block}
 /* NAV */
 #nav{
   position:fixed;top:env(safe-area-inset-top,0px);left:0;width:100%;z-index:200;
+  background:transparent;
+  border-bottom:1px solid transparent;
+  transition:background var(--ease),border-color var(--ease),box-shadow var(--ease)
+}
+#nav.scrolled{
   background:color-mix(in srgb,var(--bg) 92%,transparent);
-  backdrop-filter:blur(12px);border-bottom:1px solid var(--border);
-  transition:box-shadow var(--ease)
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--border)
 }
 body::before{
   content:"";position:fixed;inset:0 0 auto;
@@ -90,7 +94,8 @@ body::before{
   max-width:var(--max);margin:0 auto;height:66px;
   display:flex;align-items:center;justify-content:space-between;gap:2rem
 }
-.logo{font-family:var(--serif);font-size:1.25rem;font-weight:400;color:var(--fg);white-space:nowrap}
+.logo{font-family:var(--serif);font-size:1.25rem;font-weight:400;color:#F2EDE4;white-space:nowrap;transition:color var(--ease)}
+#nav.scrolled .logo{color:var(--fg)}
 .nav-links{display:flex;align-items:center;gap:1.8rem;list-style:none}
 .nav-links a{font-size:.87rem;color:var(--mid);transition:color var(--ease)}
 .nav-links a:hover{color:var(--fg)}
@@ -126,7 +131,7 @@ body::before{
 .hero-inner{position:relative;max-width:860px;margin:0 auto}
 .hero-tag{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
   color:color-mix(in srgb,#B8D4B0 80%,transparent);margin-bottom:2rem;
-  font-family:var(--sans);font-weight:500}
+  font-family:var(--sans);font-weight:500;text-align:center}
 .hero h1{color:#F2EDE4;margin-bottom:1.6rem}
 .hero-body{color:rgba(242,237,228,.72);font-size:1.1rem;margin-bottom:3rem;
   max-width:52ch;margin-left:auto;margin-right:auto}
