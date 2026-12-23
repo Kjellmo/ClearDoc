@@ -212,6 +212,13 @@ body::before{
 .tag{font-size:.74rem;padding:.28rem .7rem;background:var(--subtle);
   color:var(--mid);border-radius:100px}
 .event-info p{font-size:.93rem;color:var(--mid);max-width:60ch;line-height:1.7;margin-bottom:.4rem}
+.event-card--featured{background:var(--p1);border-color:var(--p1);color:var(--bg)}
+.event-card--featured .ev-day,.event-card--featured .ev-mon{color:var(--accent2)}
+.event-card--featured .event-info h3{color:var(--bg);font-size:clamp(1.4rem,2.5vw,1.9rem)}
+.event-card--featured .event-meta,.event-card--featured .event-info p{color:rgba(255,255,255,.75)}
+.event-card--featured .tag{background:rgba(255,255,255,.12);color:rgba(255,255,255,.85)}
+.event-card--featured:hover{border-color:var(--accent2)}
+.event-badge{display:inline-block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-family:var(--sans);font-weight:600;padding:.3rem .8rem;border-radius:100px;background:var(--accent2);color:var(--p1);margin-bottom:.8rem}
 
 .newsletter{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 .newsletter h2{margin-bottom:.8rem}
@@ -452,12 +459,13 @@ body::before{
     <span class="eyebrow center">Upcoming events</span>
     <h2 class="center">Reserve your spot</h2>
     <div class="event-list">
-      <article class="event-card reveal">
+      <article class="event-card event-card--featured reveal">
         <div class="event-date">
           <span class="ev-day" style="font-size:1.5rem;padding-top:.5rem">Apr</span>
           <span class="ev-mon">8–11</span>
         </div>
         <div class="event-info">
+          <span class="event-badge">Retreat 2027</span>
           <h3>Primal Play Retreat</h3>
           <p class="event-meta">📅 April 8–11, 2027 · 📍 Trømborgfjella, Mysen</p>
           <p>Four days of living from the body. We explore embodied consent, boundaries and presence through Primal Play, breathwork and circling. Max 30 spots.</p>
